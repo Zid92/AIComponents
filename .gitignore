@@ -1,0 +1,16 @@
+# .NET
+bin/
+obj/
+
+# Node
+node_modules/
+dist/
+coverage/
+
+# IDE
+.vs/
+.vscode/
+*.user
+
+# OS
+Thumbs.db

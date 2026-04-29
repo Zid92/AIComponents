@@ -1,0 +1,1 @@
+{"root":["./src/app.test.tsx","./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/codepane.tsx","./src/components/previewpane.tsx","./src/components/promptform.tsx","./src/services/api.ts","./src/test/setup.ts"],"version":"5.9.3"}
